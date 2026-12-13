@@ -1,6 +1,6 @@
 cask "pixelflasher" do
-  version "12.2.0.0"
-  sha256 "04bb71494896182d81f5cd023e31a0b6852711220202d282eebc8a9fde6f2732"
+  version "12.3.0.0"
+  sha256 "49d0cc69e4a8bde0dd00b0b492e9b03c57ae400bd992533bf15b292438ab51af"
 
   url "https://github.com/badabing2005/PixelFlasher/releases/download/v#{version}/PixelFlasher_MacOS.dmg"
   name "PixelFlasher"
